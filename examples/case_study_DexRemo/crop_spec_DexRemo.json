@@ -1,0 +1,26 @@
+{
+  "dpi": 300,
+  "pad_px": 16,
+  "output_dir": "./figures",
+  "crops": [
+    {
+      "pdf": "./input_DexRemo_arXiv2611.15981.pdf",
+      "page": 4,
+      "box": [0.070, 0.062, 0.930, 0.566],
+      "out_name": "01_DexRemo_Fig2_Architecture_Tasks.png"
+    },
+    {
+      "pdf": "./input_DexRemo_arXiv2611.15981.pdf",
+      "page": 5,
+      "box": [0.502, 0.062, 0.930, 0.284],
+      "out_name": "01_DexRemo_Fig3_Hand_Kinematics.png"
+    },
+    {
+      "pdf": "./input_DexRemo_arXiv2611.15981.pdf",
+      "page": 6,
+      "box": [0.072, 0.270, 0.498, 0.472],
+      "out_name": "01_DexRemo_Fig5_Force_Sensor.png"
+    }
+  ],
+  "copies": []
+}
